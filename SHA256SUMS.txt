@@ -1,0 +1,5 @@
+444489ee36bb3816462932b7c1414943c83b35f61f382ffd438a33519a8f3d25  kernel/LIO-AL00_HarmonyOS4.2.0_Opensource.tar.gz
+72740b46b6eaf07a72b590d1b5ca8d35030d96b6576d5150408d70c20ec26a42  kernel/flaskinc.tar.gz
+dad37da2de749d80c9161dbac15e747336e1d67eff0c6dc3d0e6a057a48178cf  kernel/kernel-out-prepared.tar.gz
+71b188a7c031ee8e06fb21232298ff90768fdd9f4fd58d308b71be36705ec8fa  kernelsu/wlz-kernelsu-source.tar.gz
+3fba6d900e8c4de778939ad79f3421f7357e0f57c2cf8c7552dce3fa68a52ec9  tools/linux-x86-refs_heads_android12-release-clang-r416183b1.tar.gz

@@ -1,0 +1,1 @@
+vermagic=5.10.43 SMP preempt mod_unload modversions aarch64
