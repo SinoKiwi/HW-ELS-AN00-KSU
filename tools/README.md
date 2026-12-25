@@ -2,7 +2,7 @@
 
 ## 已放入
 
-### clang r416183b1 工具链
+### clang r416183b1 工具链（Github请从Release下载）
 
 ```text
 tools/linux-x86-refs_heads_android12-release-clang-r416183b1.tar.gz
